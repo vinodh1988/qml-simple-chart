@@ -1,0 +1,36 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 23,
+                        "durationMicroseconds": 195,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 12
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 75,
+                        "errorMessage": "",
+                        "functionName": "axisX",
+                        "line": 38
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 52,
+                        "errorMessage": "",
+                        "functionName": "axisY",
+                        "line": 39
+                    }
+                ],
+                "filePath": "D:/qml/SimpleChart/Main.qml"
+            }
+        ],
+        "moduleId": "SimpleChart(appSimpleChart)"
+    }
+]

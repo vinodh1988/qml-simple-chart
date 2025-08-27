@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/SimpleChart/">
+    <file alias="Main.qml">D:/qml/SimpleChart/Main.qml</file>
+  </qresource>
+</RCC>
+
